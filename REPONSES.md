@@ -16,4 +16,8 @@ La commande `mvn dependency:tree` affiche l'arbre complet des dépendances direc
 ![alt text](image.png)## Question 5 : MySQL arrêté
 Message obtenu : com.mysql.cj.jdbc.exceptions.CommunicationsException: Communications link failure. The last packet sent successfully to the server was 0 milliseconds ago. The driver has not received any packets from the server.
 Explication : le serveur MySQL est arrêté, donc le driver ne reçoit aucune réponse sur le port 3306.## Question 7 : mot de passe sur GitHub
-Un dépôt public est lisible par tous, et Git garde tout l'historique : même supprimé plus tard, le mot de passe reste récupérable dans les anciens commits. Des robots cherchent en permanence des identifiants sur GitHub, et un mot de passe réutilisé ailleurs mettrait d'autres comptes en danger.
+Un dépôt public est lisible par tous, et Git garde tout l'historique : même supprimé plus tard, le mot de passe reste récupérable dans les anciens commits. Des robots cherchent en permanence des identifiants sur GitHub, et un mot de passe réutilisé ailleurs mettrait d'autres comptes en danger.## Question 8 : DROP TABLE IF EXISTS
+Il supprime la table si elle existe, pour repartir d'un état propre. Sans cette ligne, au deuxième lancement le CREATE TABLE échoue car la table compte existe déjà (erreur « Table 'compte' already exists »).
+
+## Question 9 : executeQuery
+SHOW COLUMNS renvoie des lignes (un ResultSet), donc on utilise executeQuery. executeUpdate sert aux requêtes qui modifient (CREATE, INSERT, UPDATE, DELETE) et renvoie seulement le nombre de lignes touchées.
