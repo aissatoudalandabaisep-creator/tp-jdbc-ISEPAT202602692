@@ -13,3 +13,7 @@ La commande `mvn dependency:tree` affiche l'arbre complet des dépendances direc
 ## Question 4 — Intérêt de Maven et de `.gitignore`
 - **Maven** standardise la structure du projet, télécharge automatiquement les bibliothèques nécessaires et automatise la compilation et l'exécution (`mvn compile exec:java`).
 - **`.gitignore`** évite d'envoyer sur GitHub les fichiers générés ou sensibles (comme le dossier `target/` produit par Maven ou les fichiers de configuration locaux), gardant un dépôt propre.
+![alt text](image.png)## Question 5 : MySQL arrêté
+Message obtenu : com.mysql.cj.jdbc.exceptions.CommunicationsException: Communications link failure. The last packet sent successfully to the server was 0 milliseconds ago. The driver has not received any packets from the server.
+Explication : le serveur MySQL est arrêté, donc le driver ne reçoit aucune réponse sur le port 3306.## Question 7 : mot de passe sur GitHub
+Un dépôt public est lisible par tous, et Git garde tout l'historique : même supprimé plus tard, le mot de passe reste récupérable dans les anciens commits. Des robots cherchent en permanence des identifiants sur GitHub, et un mot de passe réutilisé ailleurs mettrait d'autres comptes en danger.
