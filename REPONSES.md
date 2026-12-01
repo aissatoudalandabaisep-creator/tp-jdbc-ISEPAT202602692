@@ -28,3 +28,10 @@ Il supprime la table si elle existe pour repartir d'un état propre. Sans lui, a
 
 ## Question 9 : executeQuery
 SHOW COLUMNS renvoie des lignes (un ResultSet), donc on utilise executeQuery. executeUpdate sert aux requêtes qui modifient (CREATE, INSERT, UPDATE, DELETE) et renvoie seulement le nombre de lignes touchées.
+## Question 10 : doublon
+Exception : java.sql.SQLIntegrityConstraintViolationException: Duplicate entry '771234567' for key 'PRIMARY'
+Le numéro est la clé primaire : MySQL refuse deux lignes avec la même valeur.
+
+## Question 11 : apostrophe dans le titulaire
+(Collez ici le message d'erreur obtenu.)
+L'apostrophe de N'Diaye termine la chaîne SQL trop tôt, la requête devient invalide. Cela ouvre aussi la porte à l'injection SQL. Les requêtes préparées (TP suivant) règlent le problème.
