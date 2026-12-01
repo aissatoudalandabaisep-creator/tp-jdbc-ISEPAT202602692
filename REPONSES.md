@@ -20,4 +20,17 @@ Un dépôt public est lisible par tous, et Git garde tout l'historique : même s
 Il supprime la table si elle existe, pour repartir d'un état propre. Sans cette ligne, au deuxième lancement le CREATE TABLE échoue car la table compte existe déjà (erreur « Table 'compte' already exists »).
 
 ## Question 9 : executeQuery
-SHOW COLUMNS renvoie des lignes (un ResultSet), donc on utilise executeQuery. executeUpdate sert aux requêtes qui modifient (CREATE, INSERT, UPDATE, DELETE) et renvoie seulement le nombre de lignes touchées.
+SHOW COLUMNS renvoie des lignes (un ResultSet), donc on utilise executeQuery. executeUpdate sert aux requêtes qui modifient (CREATE, INSERT, UPDATE, DELETE) et renvoie seulement le nombre de lignes touchées.## Question 5 : MySQL arrêté
+Message : ...
+
+## Question 6 : dépendance retirée
+Erreur : ...
+
+## Question 7 : mot de passe sur GitHub
+...
+
+## Question 8 : DROP TABLE IF EXISTS
+...
+
+## Question 9 : executeQuery
+...
