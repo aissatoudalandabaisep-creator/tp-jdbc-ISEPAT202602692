@@ -42,4 +42,14 @@ Le curseur est placé avant la première ligne : getString lève une SQLExceptio
 Le numéro est clé primaire : au plus une ligne, donc un if suffit, sans while.
 
 ## Question 14 : SUM en SQL
-La base calcule la somme sur place et renvoie un seul résultat, sans transférer toutes les lignes : plus rapide et moins de mémoire.
+La base calcule la somme sur place et renvoie un seul résultat, sans transférer toutes les lignes : plus rapide et moins de mémoire.## Question 15 : solde = solde + montant
+La modification se fait en une seule opération côté base, de façon atomique. Lire puis écrire en Java risque d'écraser un dépôt fait entre-temps par un autre client, et demande deux requêtes.
+
+## Question 16 : UPDATE sans WHERE
+bonusParType aurait modifié tous les comptes, tous types confondus. On l'aurait remarqué dans la valeur renvoyée : 5 lignes au lieu de 2.
+
+## Question 17 : DELETE, TRUNCATE, DROP
+DELETE FROM compte supprime des lignes (toutes ou celles du WHERE), la table et sa structure restent. TRUNCATE TABLE vide toute la table d'un coup, sans condition. DROP TABLE supprime la table elle-même, structure comprise.
+
+## Question 18 : requête prudente
+Avant un DELETE avec un WHERE compliqué, on exécute d'abord un SELECT avec le même WHERE pour voir quelles lignes seraient supprimées.
