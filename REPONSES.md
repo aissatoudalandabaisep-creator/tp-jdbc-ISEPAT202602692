@@ -34,4 +34,12 @@ Le numéro est la clé primaire : MySQL refuse deux lignes avec la même valeur.
 
 ## Question 11 : apostrophe dans le titulaire
 (Collez ici le message d'erreur obtenu.)
-L'apostrophe de N'Diaye termine la chaîne SQL trop tôt, la requête devient invalide. Cela ouvre aussi la porte à l'injection SQL. Les requêtes préparées (TP suivant) règlent le problème.
+L'apostrophe de N'Diaye termine la chaîne SQL trop tôt, la requête devient invalide. Cela ouvre aussi la porte à l'injection SQL. Les requêtes préparées (TP suivant) règlent le problème.Erreur : You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'Diaye', 'STD', 0)' at line 1
+## Question 12 : getString sans next()
+Le curseur est placé avant la première ligne : getString lève une SQLException (« Illegal operation on empty result set »).
+
+## Question 13 : if (rs.next()) dans trouver
+Le numéro est clé primaire : au plus une ligne, donc un if suffit, sans while.
+
+## Question 14 : SUM en SQL
+La base calcule la somme sur place et renvoie un seul résultat, sans transférer toutes les lignes : plus rapide et moins de mémoire.
